@@ -1,2 +1,12 @@
 # Mechanical-keyboard
-A hardware project in which there is 9 keys called mechanical keyboard
+- A hardware project in which there is 9 keys called mechanical keyboard.
+- They all have a function.
+- Key 1: Copy
+- Key 2: Paste
+- Key 3: Undo
+- Key 4: Change Tab
+- Key 5: Enter
+- Key 6: Space
+- Key 7: Volume up
+- Key 8: Volume down
+- Key 9: Backspace
