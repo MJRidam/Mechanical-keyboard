@@ -16,5 +16,8 @@
 - I also watched many tutorials on how to design case of PCB(s).
 - I'd like to give special thanks to @joescotto youtube channel.
 - @joescotto helped me to learn the basics of KiCad and to design PCB(s) with its case.
+- You can press a button which functions based on what key you press.
+- If you press Key 6 your output will come space and if you press Key 2 the output will be pasted.
+- There are 9 keys in total. Each of them have their own function.
 - If you'd like to check out my GitHub profile you can click this link:
 - https://github.com/MJRidam
