@@ -10,3 +10,11 @@
 - Key 7: Volume up
 - Key 8: Volume down
 - Key 9: Backspace
+- The PCB was designed in KiCad.
+- The case of PCB was designed in OnShape.
+- I watched many tutorial in order to be good on designing PCB(s).
+- I also watched many tutorials on how to design case of PCB(s).
+- I'd like to give special thanks to @joescotto youtube channel.
+- @joescotto helped me to learn the basics of KiCad and to design PCB(s) with its case.
+- If you'd like to check out my GitHub profile you can click this link:
+- https://github.com/MJRidam
