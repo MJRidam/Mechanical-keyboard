@@ -20,15 +20,14 @@ I made this because I was frustrated hitting shortcut keys. This macropad helps 
 ## How did I make it?
 I designed the PCB using KiCad and made the case design using Onshape. I watched different tutorials to learn how to use these tools and improve my designing skills.
 
-## Who helped me?
-A special thanks to the **@joescotto YouTube channel** for helping me learn the basics of KiCad and PCB designing. The tutorials helped me a lot while working on this project.
-
 ## How to use it?
 Connect the macropad to your computer and press any key. Each key will perform its own function.
 
 For example, pressing Key 1 will copy something, while pressing Key 2 will paste it.
 
 ![alt text](<Screenshot 2026-12-20 104853.png>)
+![alt text](<Screenshot 2026-12-20 121631.png>)
+![alt text](<Screenshot 2026-12-20 122005.png>)
 
 ## Contact Me
 - Facebook: https://www.facebook.com/ridam.bhattarai.798370/
