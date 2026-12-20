@@ -1,17 +1,34 @@
-# Mechanical-keyboard
-# Functions:
-- A hardware project in which there is 9 keys called mechanical keyboard.They all have a function. Key 1: Copy, Key 2: Paste,  Key 3: Undo, Key 4: Change, Key 5: Enter, Key 6: Space,Key 7: Volume up, Key 8: Volume down, Key 9: Backspace.
+# Mechanical Keyboard- (9-Key Macropad)
 
-# How did I made this:
-- The PCB was designed in KiCad. The case of PCB was designed in OnShape. I watched many tutorial in order to be good on designing PCB(s).I also watched many tutorials on how to design case of PCB(s).
+## What is it?
+This is a small mechanical keyboard which contains 9 keys. Each key has a different function to make everyday computer tasks easier and faster.
 
-# Who helped me to learn all of these: 
-- I'd like to give special thanks to @joescotto youtube channel. @joescotto helped me to learn the basics of KiCad and to design PCB(s) with its case.
+## Why did I made this?
+I made this because I was frustrated hitting shortcut keys. This macropad helps to make  working or coding much easier and faster.
 
-# How to use it:
-- You can press a button which functions based on what key you press. If you press Key 6 your output will come space and if you press Key 2 the output will be pasted. There are 9 keys in total. Each of them have their own function.
+## Key Functions
+- Key 1: Ctrl + C (Copy)
+- Key 2: Ctrl + V (Paste)
+- Key 3: Ctrl + Z (Undo)
+- Key 4: Alt + Tab (Switch Windows)
+- Key 5: Enter
+- Key 6: Space
+- Key 7: Volume Up
+- Key 8: Volume Down
+- Key 9: Backspace
 
-# Contact me on:
+## How did I make it?
+I designed the PCB using KiCad and made the case design using Onshape. I watched different tutorials to learn how to use these tools and improve my designing skills.
+
+## Who helped me?
+A special thanks to the **@joescotto YouTube channel** for helping me learn the basics of KiCad and PCB designing. The tutorials helped me a lot while working on this project.
+
+## How to use it?
+Connect the macropad to your computer and press any key. Each key will perform its own function.
+
+For example, pressing Key 1 will copy something, while pressing Key 2 will paste it.
+
+## Contact Me
 - Facebook: https://www.facebook.com/ridam.bhattarai.798370/
-- Github: https://github.com/MJRidam
-- Mail to: mjridam@gmail.com
+- GitHub: https://github.com/MJRidam
+- Email: mjridam@gmail.com
