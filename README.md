@@ -28,6 +28,8 @@ Connect the macropad to your computer and press any key. Each key will perform i
 
 For example, pressing Key 1 will copy something, while pressing Key 2 will paste it.
 
+![alt text](<Screenshot 2026-12-20 104853.png>)
+
 ## Contact Me
 - Facebook: https://www.facebook.com/ridam.bhattarai.798370/
 - GitHub: https://github.com/MJRidam
